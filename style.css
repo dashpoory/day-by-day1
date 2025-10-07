@@ -1,0 +1,61 @@
+body{
+    font-family: 'Times New Roman', Times, serif;
+    font-size: 15px;
+    text-align: center;
+    background-image: url(img/back.jpeg);
+    background-repeat: no-repeat;
+    /* background-attachment: fixed; */
+    background-size: cover;
+}
+.foter{
+    background-color: aqua;
+    width: 100px;
+    height: 95px;
+    border-radius: 100%;
+    margin: auto;
+    padding: 10px;
+    padding-top: 20px;
+    box-shadow: 1px 1cap 20px rgb(0, 0, 0);
+}
+.pfoter{
+    color: red;
+    font-weight: 900;
+    font-size: 2em;
+    margin: 0%;
+}
+.pagelinck{
+    display: flex;
+    flex-wrap: nowrap;
+    justify-content: space-evenly;
+    background-color: rgb(241, 227, 124);
+    border-radius: 20px;
+}
+a{
+    text-decoration: none;
+    color: red;
+}
+.d1{
+    width: 30%;
+}
+.d1:hover{
+    background-color: rgb(120, 119, 119);
+}
+.matn1{
+    margin:0%;
+    background-color: aliceblue;
+    display: inline-block;
+}
+.box1{
+    display: flex;
+    margin: auto;
+    background-color: aliceblue;
+    border-radius: 20px;
+    padding: 5px;
+}
+.box3{
+    margin: auto;
+    background-color: aliceblue;
+    border-radius: 20px;
+    padding: 5px;
+    max-width: 500px;
+}
